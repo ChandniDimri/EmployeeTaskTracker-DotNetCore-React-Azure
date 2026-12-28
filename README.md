@@ -3,8 +3,8 @@
 A full-stack task management web application built with **ASP.NET Core 9 Web API**, **Entity Framework Core**, **MS SQL Server**, and **ReactJS**, deployed on **Microsoft Azure**.
 
 ## Live Cloud Demo
-- **Live React App:** https://azurestaticapps.net
-- **Live Azure Swagger API:** https://azurewebsites.net
+- **Live React App:** [https://azurestaticapps.net](https://icy-pond-03cff5c00.4.azurestaticapps.net/)
+- **Live Azure Swagger API:**[ https://azurewebsites.net](https://tasktracker-api-chandni-axb6axdmfkh3enbg.centralindia-01.azurewebsites.net/swagger/index.html)
 - **Cloud Infrastructure:** Hosted on Microsoft Azure Static Web Apps, Azure App Service, and Azure SQL Database *(Note: Built on Azure Free Tier—initial load may take ~15–20 seconds while Azure SQL Serverless wakes up from auto-pause).*
 
 ## Tech Stack
