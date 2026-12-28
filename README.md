@@ -2,6 +2,10 @@
 
 A full-stack task management web application built with **ASP.NET Core 9 Web API**, **Entity Framework Core**, **MS SQL Server**, and **ReactJS**, deployed on **Microsoft Azure**.
 
+## Live Cloud Demo
+- **Live Azure Swagger API:** https://azurewebsites.net
+- **Cloud Infrastructure:** Hosted on Microsoft Azure App Service with Azure SQL Database
+
 ## Tech Stack
 - **Backend:** C#, ASP.NET Core 9 Web API, Entity Framework Core (Code-First Migrations)
 - **Database:** MS SQL Server / Azure SQL Database
